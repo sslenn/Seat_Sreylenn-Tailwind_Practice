@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Lab 08.2 Tabs</title>
+</head>
+<body class="bg-white p-10 flex justify-center">
+
+    <div class="w-full max-w-sm border rounded-lg shadow-md bg-white">
+        <div class="p-6 text-center space-y-4">
+
+            <h1 class="text-xl font-semibold tracking-wide">About</h1>
+
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" alt="adipisicing"
+                class="w-full h-40 object-cover rounded-md">
+
+            <!-- Tabs -->
+            <div class="flex bg-gray-200 rounded-md overflow-hidden text-sm font-medium">
+                <button class="tab-btn active flex-1 py-2 bg-white" data-tab="history">History</button>
+                <button class="tab-btn flex-1 py-2" data-tab="vision">Vision</button>
+                <button class="tab-btn flex-1 py-2" data-tab="goals">Goals</button>
+            </div>
+
+            <!-- Tab content -->
+            <div class="text-left text-xs leading-relaxed mt-2">
+
+                <div id="history" class="tab-content">
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum vero unde
+                    maiores explicabo velit esse molestias!
+                </div>
+
+                <div id="vision" class="tab-content hidden">
+                    Vision: Soft, clean aesthetic. Synth crucifix offal, tbh hoodie
+                    whatever succulents paleo truffaut.
+                </div>
+
+                <div id="goals" class="tab-content hidden">
+                    Goals: Better teamwork, stronger unity, long-term sustainable learning.
+                </div>
+
+            </div>
+        </div>
+    </div>
+</body>
+</html>

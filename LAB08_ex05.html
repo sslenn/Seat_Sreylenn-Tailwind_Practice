@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./dist/output.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>No JS Menu</title>
+</head>
+<body class="bg-gray-100 h-screen p-6">
+
+    <!-- HIDDEN CHECKBOX -->
+    <input type="checkbox" id="menuToggle" class="hidden peer">
+
+    <!-- HAMBURGER BUTTON -->
+    <label for="menuToggle" class="text-3xl cursor-pointer">
+        ☰
+    </label>
+
+    <!-- DROPDOWN MENU -->
+    <div class="hidden peer-checked:block mt-3 w-48 bg-white shadow-lg rounded-lg p-4 space-y-3">
+
+        <p class="cursor-pointer hover:text-blue-500">Home</p>
+        <p class="cursor-pointer hover:text-blue-500">About</p>
+        <p class="cursor-pointer hover:text-blue-500">Projects</p>
+        <p class="cursor-pointer hover:text-blue-500">Contact</p>
+
+    </div>
+
+</body>
+</html>
+

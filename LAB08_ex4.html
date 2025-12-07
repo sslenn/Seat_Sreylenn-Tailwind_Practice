@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./dist/output.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>LAB08.6 Navbar</title>
+</head>
+<body class="bg-gray-100">
+
+<!-- NAVBAR -->
+<nav class="bg-white shadow px-6 py-4 flex items-center justify-between">
+    <h1 class="font-bold text-lg">NAV-BAR</h1>
+
+    <!-- Desktop Menu -->
+    <ul class="hidden md:flex gap-6 text-sm">
+        <li class="cursor-pointer hover:text-blue-500">Home</li>
+        <li class="cursor-pointer hover:text-blue-500">About</li>
+        <li class="cursor-pointer hover:text-blue-500">Projects</li>
+        <li class="cursor-pointer hover:text-blue-500">Contact</li>
+    </ul>
+
+
+    <!-- Hamburger (mobile only) -->
+    <button id="navBtn" class="md:hidden text-xl">☰</button>
+</nav>
+
+<!-- MOBILE DROPDOWN -->
+<div id="mobileMenu" class="hidden bg-white shadow px-6 py-4 space-y-3 text-sm">
+    <p class="cursor-pointer">Home</p>
+    <p class="cursor-pointer">About</p>
+    <p class="cursor-pointer">Projects</p>
+    <p class="cursor-pointer">Contact</p>
+</div>
+
+
+</body>
+</html>
